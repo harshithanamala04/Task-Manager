@@ -1,0 +1,51 @@
+<!-- <div class="task-container">
+  <h2>Task Manager</h2>
+
+  <div class="input-box">
+    <input [(ngModel)]="taskName" placeholder="Enter new task">
+    <button (click)="addTask()">Add Task</button>
+  </div>
+
+  <div class="task-list">
+    <div class="task-item" *ngFor="let task of tasks; let i = index">
+      <span 
+        (click)="toggleTask(i)" 
+        [ngClass]="{ 'done': task.completed }">
+        {{ task.name }} 
+      </span>
+      <button class="delete-btn" (click)="deleteTask(i)">Delete</button>
+    </div>
+  </div>
+
+  <div class="nav">
+    <button routerLink="/dashboard">Back to Dashboard</button>
+  </div>
+</div> -->
+
+<div class="task-container">
+  <h2>Task Manager</h2>
+
+  <div class="input-box">
+    <input [(ngModel)]="taskName" placeholder="Enter new task">
+    <button (click)="addTask()">Add Task</button>
+  </div>
+
+  <div class="task-list">
+    <div class="task-item" *ngFor="let task of tasks; let i = index">
+      <span [ngClass]="{ 'done': task.completed }">
+        {{ task.name }}
+      </span>
+
+      <div class="action-buttons">
+        <button class="complete-btn" (click)="toggleTask(i)">
+          {{ task.completed ? 'Undo' : 'Complete' }}
+        </button>
+        <button class="delete-btn" (click)="deleteTask(i)">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav">
+    <button routerLink="/dashboard">Back to Dashboard</button>
+  </div>
+</div>

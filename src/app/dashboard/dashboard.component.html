@@ -1,0 +1,43 @@
+<div class="dashboard-wrapper">
+
+  <h1 class="title">Dashboard</h1>
+  <p class="subtitle">Overview of your tasks</p>
+
+  <div class="card-container">
+
+    <div class="card">
+      <h3>Total Tasks</h3>
+      <p>{{ totalTasks }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Completed</h3>
+      <p>{{ completedTasks }}</p>
+    </div>
+
+    <div class="card">
+      <h3>Pending</h3>
+      <p>{{ pendingTasks }}</p>
+    </div>
+
+  </div>
+
+  <div class="actions">
+    <a routerLink="/tasks">Go to Tasks</a>
+  </div>
+
+  <div class="actions">
+    <a routerLink="/login">Logout</a>
+  </div>
+  
+</div>
+
+<!-- <div class="dashboard-container">
+  <h1>Dashboard</h1>
+  <div class="stats">
+    <p>Total Tasks: {{ totalTasks }}</p>
+    <p>Completed: {{ completedTasks }}</p>
+  </div>
+  
+  <button routerLink="/tasks">Go to Tasks</button>
+</div> -->
